@@ -1,0 +1,238 @@
+{
+  "main": {
+    "id": "63b99a9e2767ae0b",
+    "type": "split",
+    "children": [
+      {
+        "id": "8783765c6209ad07",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1b7f4c9297c28423",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Machine Learning/Notas/Clase 8 - 24_10 - Evaluación de predictivos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Clase 8 - 24_10 - Evaluación de predictivos"
+            }
+          },
+          {
+            "id": "7b5c4902fdc17ec3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Redes Neuronales/Notas/Estudio prueba 2.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Estudio prueba 2"
+            }
+          },
+          {
+            "id": "62d566d7ca35fc6c",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Pasted image 20251009083911.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20251009083911"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3a1e4ef55d4e85cd",
+    "type": "split",
+    "children": [
+      {
+        "id": "bcf8fdeaa4b58f52",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7b3b376107ed8c44",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "e1e0f1cf675e73cf",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "df27591531131f09",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6a718f8ae16b1eb4",
+    "type": "split",
+    "children": [
+      {
+        "id": "5d6f81dcde5798b6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1cfa50a7cfda1de8",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Machine Learning/Notas/Clase 8 - 24_10 - Evaluación de predictivos.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Clase 8 - 24_10 - Evaluación de predictivos"
+            }
+          },
+          {
+            "id": "f246738f2584c4a9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Macroeconomía/Notas/Clase  1 - 08_08 - Mercado de Bienes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Clase  1 - 08_08 - Mercado de Bienes"
+            }
+          },
+          {
+            "id": "eddd475290d94f02",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "682d55db353cbfd6",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Macroeconomía/Notas/Clase  1 - 08_08 - Mercado de Bienes.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Clase  1 - 08_08 - Mercado de Bienes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Crear nueva base": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "62d566d7ca35fc6c",
+  "lastOpenFiles": [
+    "Pasted image 20251009083951.png",
+    "Pasted image 20251009083927.png",
+    "Pasted image 20251009083911.png",
+    "Machine Learning/Notas/Clase 8 - 24_10 - Evaluación de predictivos.md",
+    "Redes Neuronales/Notas/Estudio prueba 2.md",
+    "Machine Learning/Pdfs/08 Predictivo Evaluacion.key.pdf",
+    "Machine Learning/Pdfs/08 Predictivo Evaluacion.key.pdf.crdownload",
+    "Pasted image 20251009084113.png",
+    "Pasted image 20251009084005.png",
+    "Redes Neuronales/Notas/Clase 4 - 28_08 - Entrenamiento con pytorch.md",
+    "Pasted image 20251009084104.png",
+    "Pasted image 20251009084037.png",
+    "Pasted image 20251009084024.png",
+    "Marketing/Notas/Clase 4 - 27_08 - Análisis de marketing, a_b testing y propensity score.md",
+    "Macroeconomía/Notas/Clase 2 -22_08 - Mercado del dinero.md",
+    "Macroeconomía/Notas/Sin título.md",
+    "Macroeconomía/Notas/Clase  1 - 08_08 - Mercado de Bienes.md",
+    "Macroeconomía/pdfs/Macroeconomía I - Tema 2 - Mercado de bienes.pdf",
+    "Macroeconomía/pdfs/Macroeconomía I - Tema 5 - Mercado del trabajo.pptx",
+    "Macroeconomía/pdfs/Unconfirmed 549491.crdownload",
+    "Macroeconomía/pdfs/Economía Global - Unidad 5 - Economía Abierta y Mercado Cambiario al Corto Plazo.pptx",
+    "Macroeconomía/pdfs/Unconfirmed 386050.crdownload",
+    "Macroeconomía/pdfs/Macroeconomía I - Tema 4 - Modelo IS LM.pptx",
+    "Macroeconomía/pdfs/Unconfirmed 811107.crdownload",
+    "Macroeconomía/pdfs/Macroeconomía I - Tema 1 - Cuentas Nacionales.pptx",
+    "Organización Industrial/Notas/Clase 4 - 28_08 -.md",
+    "Machine Learning/Notas/Clase 3 - 29_08 - Feature selection.md",
+    "Redes Neuronales/Notas/Clase 3 - 21_08 - Regresión logística e Introducción a las redes neuronales.md",
+    "Machine Learning/Notas/Clase 2 - 22_08 - Preparación de los datos.md",
+    "Organización Industrial/Notas/Clase 3 - 21_08 - Poder de mercado.md",
+    "Organización Industrial/Notas/Clase 2 - 14_08 - Repaso de microeconomía 1.md",
+    "Redes Neuronales/Notas/Clase 2 - 14_08 - Repaso de algebra y Shallow Models.md",
+    "Pasted image 20250813142331.png",
+    "2025-08-13.md",
+    "cree un enlace.md",
+    "Bienvenido.md"
+  ]
+}
